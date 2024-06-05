@@ -28,7 +28,7 @@ _Acción Legal:_ El socio pueden demandar al responsable por violación de la cl
 
 _Si un integrante reutiliza el código:_
 
-_Acción Legal: _Se debe iniciar una demanda por violación de propiedad intelectual y uso indebido de los recursos de la empresa. Legislación: La Ley de Propiedad Intelectual (Ley 11.723) protege los derechos sobre el código y el Código Penal Argentino puede aplicar sanciones por apropiación indebida.
+_Acción Legal:_ Se debe iniciar una demanda por violación de propiedad intelectual y uso indebido de los recursos de la empresa. Legislación: La Ley de Propiedad Intelectual (Ley 11.723) protege los derechos sobre el código y el Código Penal Argentino puede aplicar sanciones por apropiación indebida.
 
 ### _Adulteración de la Base de Datos Externamente:_
 
