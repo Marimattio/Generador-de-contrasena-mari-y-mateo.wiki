@@ -1,4 +1,4 @@
-**_# Conformación del Grupo como Instrumento Legal:_**
+# **_Conformación del Grupo como Instrumento Legal:_**
 
 ## **Sociedad:** La sociedad se constituye como una Sociedad de Responsabilidad Limitada (SRL).
 
