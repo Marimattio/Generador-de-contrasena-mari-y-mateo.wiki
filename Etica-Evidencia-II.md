@@ -19,51 +19,69 @@ Definición clara de los roles a los socios
 
 ***
 
-Cláusulas:
+# **_Cláusulas:_**
 
-De Proteccion: Protección de la información interna de la asociación. 
+## **De Proteccion:** 
+Protección de la información interna de la asociación. 
 
-Propiedad intelectual: Reglas sobre el uso del código y los productos desarrollados. 
+## **Propiedad intelectual:** 
+Reglas sobre el uso del código y los productos desarrollados. 
 
-Resolución de conflictos: Mecanismos para resolver disputas internas. Restricciones para evitar que otras personas trabajen en nuestro proyectos y que compitan directamente con la empresa.
+## **Resolución de conflictos:** 
+Mecanismos para resolver disputas internas. Restricciones para evitar que otras personas trabajen en nuestro proyectos y que compitan directamente con la empresa.
 
-Matriculación para Ejercer la Profesión:
+
+***
+
+# **_ Matriculación para Ejercer la Profesión:_**
 
 Somos una asociación que recién está empezando, por lo tanto no contamos con matrícula legalizada.
 
-Penalización por No Matriculación:
+## **Penalización por No Matriculación:**
 
-Como integrante si, no realiza la matriculación correspondiente:
+## **Como integrante si, no realiza la matriculación correspondiente:**
 
-Penalización: La persona no podrá ejercer legalmente su profesión y podría enfrentar sanciones que incluyen multas y la prohibición de ejercer hasta regularizar su situación.
+### **Penalización: **
+La persona no podrá ejercer legalmente su profesión y podría enfrentar sanciones que incluyen multas y la prohibición de ejercer hasta regularizar su situación.
 
-Si un integrante divulga datos internos:
+## **Si un integrante divulga datos internos:**
 
-Acción Legal: El socio pueden demandar al responsable por violación de la cláusula de confidencialidad del contrato de trabajo y el contrato social. Legislación: Según la Ley de Protección de Datos Personales (Ley 25.326) y el Código Penal Argentino, se pueden imponer sanciones por divulgación no autorizada de información.
+### **Acción Legal:** 
+El socio pueden demandar al responsable por violación de la cláusula de confidencialidad del contrato de trabajo y el contrato social. Legislación: Según la Ley de Protección de Datos Personales (Ley 25.326) y el Código Penal Argentino, se pueden imponer sanciones por divulgación no autorizada de información.
 
-Reutilización del Código para Fines Personales:
+***
 
-Si un integrante reutiliza el código:
+# **_Reutilización del Código para Fines Personales:_**
 
-Acción Legal: Se debe iniciar una demanda por violación de propiedad intelectual y uso indebido de los recursos de la empresa. Legislación: La Ley de Propiedad Intelectual (Ley 11.723) protege los derechos sobre el código y el Código Penal Argentino puede aplicar sanciones por apropiación indebida.
+## **Si un integrante reutiliza el código:**
 
-Adulteración de la Base de Datos Externamente:
+### **Acción Legal:** 
+Se debe iniciar una demanda por violación de propiedad intelectual y uso indebido de los recursos de la empresa. Legislación: La Ley de Propiedad Intelectual (Ley 11.723) protege los derechos sobre el código y el Código Penal Argentino puede aplicar sanciones por apropiación indebida.
 
-Si la base de datos es adulterada externamente:
+***
 
-Instrumento Legal: La empresa puede recurrir a la Ley de Delitos Informáticos (Ley 26.388), que penaliza el acceso no autorizado a sistemas informáticos y la alteración de datos.
+# _**Adulteración de la Base de Datos Externamente:**_
 
-Negligencia de Programadores:
+## **Si la base de datos es adulterada externamente:**
 
-En caso de negligencia:
+### **Instrumento Legal:** La empresa puede recurrir a la Ley de Delitos Informáticos (Ley 26.388), que penaliza el acceso no autorizado a sistemas informáticos y la alteración de datos.
 
-Instrumento Legal: Se acude a la Ley de Defensa del Consumidor (Ley 24.240) y al contrato de trabajo. Responsable: La empresa puede iniciar un procedimiento interno y, de ser necesario, acciones legales contra el programador negligente.
+***
 
-Reemplazo del Sistema por Otro Proveedor:
+## **_Negligencia de Programadores:_**
 
-Si un cliente decide reemplazar el sistema:
+## **En caso de negligencia:**
 
-La asociación debe:
+### **Instrumento Legal: **
+Se acude a la Ley de Defensa del Consumidor (Ley 24.240) y al contrato de trabajo. Responsable: La empresa puede iniciar un procedimiento interno y, de ser necesario, acciones legales contra el programador negligente.
+
+***
+
+# _**Reemplazo del Sistema por Otro Proveedor:**_
+
+## **Si un cliente decide reemplazar el sistema:**
+
+### **La asociación debe:**
 Facilitar la transición proporcionando la documentación y soporte necesario. Respetar las decisiones del cliente y mantener una conducta profesional. Comunicar a los colegas y empleados de manera transparente y asegurar que se cumplan las obligaciones contractuales hasta el término del contrato
 
 
