@@ -1,10 +1,13 @@
 # **_Conformación del Grupo como Instrumento Legal:_**
 
-## **Sociedad:** La sociedad se constituye como una Sociedad de Responsabilidad Limitada (SRL).
+## **Sociedad:** 
+La sociedad se constituye como una Sociedad de Responsabilidad Limitada (SRL).
 
-## **Socios:** Mateo Bruno y Marianela Mattio: socios fundadores. 
+## **Socios:** 
+Mateo Bruno y Marianela Mattio: socios fundadores. 
 
-## **CEO:** Mateo Bruno asume el rol de CEO debido a su conocimientos sobre el manejo de la empresa.
+## **CEO:** 
+Mateo Bruno asume el rol de CEO debido a su conocimientos sobre el manejo de la empresa.
 
 ### _El contrato de constitución de la SRL incluirá cláusulas que aborden:_
 
