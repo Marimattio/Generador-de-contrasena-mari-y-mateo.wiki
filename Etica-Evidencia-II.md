@@ -33,7 +33,7 @@ Mecanismos para resolver disputas internas. Restricciones para evitar que otras 
 
 ***
 
-# **_ Matriculación para Ejercer la Profesión:_**
+# **_Matriculación para Ejercer la Profesión:_**
 
 Somos una asociación que recién está empezando, por lo tanto no contamos con matrícula legalizada.
 
@@ -41,7 +41,7 @@ Somos una asociación que recién está empezando, por lo tanto no contamos con 
 
 ## **Como integrante si, no realiza la matriculación correspondiente:**
 
-### **Penalización: **
+### **Penalización:**
 La persona no podrá ejercer legalmente su profesión y podría enfrentar sanciones que incluyen multas y la prohibición de ejercer hasta regularizar su situación.
 
 ## **Si un integrante divulga datos internos:**
@@ -72,7 +72,7 @@ Se debe iniciar una demanda por violación de propiedad intelectual y uso indebi
 
 ## **En caso de negligencia:**
 
-### **Instrumento Legal: **
+### **Instrumento Legal:**
 Se acude a la Ley de Defensa del Consumidor (Ley 24.240) y al contrato de trabajo. Responsable: La empresa puede iniciar un procedimiento interno y, de ser necesario, acciones legales contra el programador negligente.
 
 ***
