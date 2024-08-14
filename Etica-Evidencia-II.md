@@ -11,9 +11,13 @@ Mateo Bruno asume el rol de CEO debido a su conocimientos sobre el manejo de la 
 
 ### _El contrato de constitución de la SRL incluirá cláusulas que aborden:_
 
-Participación accionaria: La distribución de las acciones entre los socios.
+## **Participación accionaria:** 
+La distribución de las acciones entre los socios.
 
-Roles y responsabilidades: Definición clara de los roles a los socios 
+## **Roles y responsabilidades:** 
+Definición clara de los roles a los socios 
+
+***
 
 Cláusulas:
 
